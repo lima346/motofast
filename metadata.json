@@ -1,0 +1,7 @@
+{
+  "name": "MotoFast - Moto-Táxi & Delivery",
+  "description": "A comprehensive platform for motorcycle taxi and fast delivery services, featuring real-time tracking, dynamic pricing, and local payment integration.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
